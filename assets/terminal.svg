@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 324" width="900" height="324" role="img" aria-label="Boot log: deep learning, MLOps, 5G/6G AIOps, side quests in progress, seeking PFE 2027">
+<defs>
+<clipPath id="round"><rect width="900" height="324" rx="12"/></clipPath>
+<linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#3a0ca3"/><stop offset="1" stop-color="#ff2a6d"/></linearGradient>
+<pattern id="scan" width="4" height="3" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity=".3"/></pattern>
+<radialGradient id="vig" cx=".5" cy=".5" r=".8"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></radialGradient>
+<filter id="g" x="-5%" y="-30%" width="110%" height="160%"><feGaussianBlur stdDeviation="1.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+
+<clipPath id="c0"><rect class="t" style="animation-delay:1.00s" x="0" y="58" width="880" height="29"/></clipPath>
+<clipPath id="c1"><rect class="t" style="animation-delay:2.05s" x="0" y="87" width="880" height="29"/></clipPath>
+<clipPath id="c2"><rect class="t" style="animation-delay:3.10s" x="0" y="116" width="880" height="29"/></clipPath>
+<clipPath id="c3"><rect class="t" style="animation-delay:4.15s" x="0" y="145" width="880" height="29"/></clipPath>
+<clipPath id="c4"><rect class="t" style="animation-delay:5.20s" x="0" y="174" width="880" height="29"/></clipPath>
+<clipPath id="c5"><rect class="t" style="animation-delay:6.25s" x="0" y="203" width="880" height="29"/></clipPath>
+<clipPath id="c6"><rect class="t" style="animation-delay:7.30s" x="0" y="232" width="880" height="29"/></clipPath>
+<clipPath id="c7"><rect class="t" style="animation-delay:8.35s" x="0" y="261" width="880" height="29"/></clipPath>
+<style>
+@keyframes type{from{width:0}}
+.t{animation-name:type;animation-duration:.85s;animation-timing-function:steps(48,end);animation-fill-mode:both}
+.m{font-family:'Courier New',Courier,monospace;font-size:15px;white-space:pre}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.cur{animation:blink 1s step-end infinite}
+</style></defs>
+<g clip-path="url(#round)">
+<rect width="900" height="324" fill="#07070f"/>
+<rect width="900" height="38" fill="url(#bar)"/>
+<circle cx="26" cy="19" r="6" fill="#ff5f56"/>
+<circle cx="48" cy="19" r="6" fill="#ffbd2e"/>
+<circle cx="70" cy="19" r="6" fill="#27c93f"/>
+<text x="450" y="24" text-anchor="middle" class="m" fill="#ffffff" font-weight="700" letter-spacing="2">AHMED_OS v2027 - TERMINAL</text>
+<g clip-path="url(#c0)" filter="url(#g)"><text x="22" y="78" class="m"><tspan fill="#05d9e8">ahmed@retro-os:~$ </tspan><tspan fill="#39ff14">./boot --profile</tspan></text></g>
+<g clip-path="url(#c1)" filter="url(#g)"><text x="22" y="107" class="m"><tspan fill="#39ff14">[ OK ]</tspan><tspan fill="#c8c8e0"> loading brain.exe </tspan><tspan fill="#4b4b73">............. </tspan><tspan fill="#ffffff">deep learning | forecasting | XAI</tspan></text></g>
+<g clip-path="url(#c2)" filter="url(#g)"><text x="22" y="136" class="m"><tspan fill="#39ff14">[ OK ]</tspan><tspan fill="#c8c8e0"> mounting /mlops </tspan><tspan fill="#4b4b73">............... </tspan><tspan fill="#ffffff">MLflow | ONNX | Docker | CI/CD</tspan></text></g>
+<g clip-path="url(#c3)" filter="url(#g)"><text x="22" y="165" class="m"><tspan fill="#39ff14">[ OK ]</tspan><tspan fill="#c8c8e0"> tuning radio </tspan><tspan fill="#4b4b73">.................. </tspan><tspan fill="#ffffff">5G/6G slicing | SINR | SLA AIOps</tspan></text></g>
+<g clip-path="url(#c4)" filter="url(#g)"><text x="22" y="194" class="m"><tspan fill="#39ff14">[ OK ]</tspan><tspan fill="#c8c8e0"> compiling side quests </tspan><tspan fill="#4b4b73">......... </tspan><tspan fill="#ffffff">File Converter + NetCheck</tspan></text></g>
+<g clip-path="url(#c5)" filter="url(#g)"><text x="22" y="223" class="m"><tspan fill="#fff200">[WARN]</tspan><tspan fill="#c8c8e0"> side quests status </tspan><tspan fill="#4b4b73">............ </tspan><tspan fill="#ffffff">not finished yet. still shipping.</tspan></text></g>
+<g clip-path="url(#c6)" filter="url(#g)"><text x="22" y="252" class="m"><tspan fill="#ff2a6d">[ >> ]</tspan><tspan fill="#c8c8e0"> seeking PFE 2027 </tspan><tspan fill="#4b4b73">.............. </tspan><tspan fill="#ffffff">MLOps / Data / Telecom AI</tspan></text></g>
+<g clip-path="url(#c7)" filter="url(#g)"><text x="22" y="281" class="m"><tspan fill="#05d9e8">ahmed@retro-os:~$ </tspan><tspan fill="#39ff14"></tspan><tspan class="cur" fill="#39ff14">_</tspan></text></g>
+<rect width="900" height="324" fill="url(#scan)"/><rect width="900" height="324" fill="url(#vig)"/>
+</g>
+<rect x="1" y="1" width="898" height="322" rx="12" fill="none" stroke="#05d9e8" stroke-width="2" stroke-opacity=".7"/>
+</svg>
